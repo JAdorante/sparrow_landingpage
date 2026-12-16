@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ravenry builds organizational intelligence: a Sparrow for each person, a Nest for each team, and the context that connects them. A Harvard Innovation Labs venture.">
+<meta name="description" content="Ravenry builds organizational intelligence: a Sparrow for each person, a Nest for each team, and the context that connects them.">
 <title>Ravenry</title>
 
 <!-- Twitter Card -->
@@ -144,7 +144,7 @@
   @keyframes nerve{0%{transform:translateX(0)} 68%,100%{transform:translateX(calc(100vw + 16px))}}
   .hero-base{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:10px 40px; padding-block:18px 22px}
   .triad{display:flex; flex-wrap:wrap; gap:8px clamp(24px,4.4vw,72px)}
-  .triad li, .venture{font-family:var(--mono); font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3)}
+  .triad li{font-family:var(--mono); font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3)}
 
   /* ---------- film ---------- */
   /* Each cut has its own ground (--film), a shade off the page. The band eases the page into that shade and back,
@@ -188,69 +188,10 @@
   .pair p:last-child{color:var(--ink-2); font-size:clamp(18px,1.4vw,20px); max-width:24em; margin-top:4px; text-wrap:pretty}
   @media (max-width:720px){ .pair{grid-template-columns:1fr} }
 
-  .plate{
-    grid-column:1 / -1; margin-top:clamp(48px,6vw,88px);
-    background:var(--panel); border:1px solid var(--rule);
-    padding:clamp(18px,2.6vw,36px) clamp(16px,2.8vw,40px) clamp(18px,2.4vw,30px);
-  }
-  .plate-head{display:flex; justify-content:space-between; gap:8px 24px; flex-wrap:wrap; padding-bottom:clamp(18px,2.4vw,30px)}
-  .plate-head .label{color:var(--ink-3); font-size:11px}
-  .arch{display:block; width:100%; height:auto; overflow:visible}
-  .arch-tall{display:none; max-width:460px; margin-inline:auto}
-  @media (max-width:1039px){ .arch-wide{display:none} .arch-tall{display:block} }
-
-  .arch text{font-family:var(--display)}
-  .t-name{font-weight:650; font-size:17px; letter-spacing:-.01em; fill:var(--ink)}
-  .t-note{font-family:var(--mono) !important; font-size:11.5px; fill:var(--ink-3)}
-  .t-cap{font-family:var(--mono) !important; font-size:11px; letter-spacing:.16em; fill:var(--ink-3)}
-  .t-sys{font-family:var(--mono) !important; font-size:12px; fill:var(--ink-2); text-anchor:middle}
-  .t-hex{font-weight:650; font-size:17px; fill:var(--on-ink); text-anchor:middle}
-  .t-hexsub{font-family:var(--mono) !important; font-size:10.5px; fill:var(--on-ink); fill-opacity:.64; text-anchor:middle}
-  .t-node{font-weight:650; font-size:16px; fill:var(--ink)}
-  .t-role{font-family:var(--mono) !important; font-size:10.5px; fill:var(--ink-3)}
-  .arch-tall .t-cap{font-size:9px; letter-spacing:.12em}
-  .arch-tall .t-sys{font-size:10.5px}
-  .arch-tall .t-hex{font-size:14px}
-  .arch-tall .t-hexsub{font-size:9px}
-  .arch-tall .t-node{font-size:12px}
-
-  .bound{fill:none; stroke:var(--ink-3); stroke-width:1; stroke-dasharray:1 5; stroke-linecap:round}
-  .sys{fill:var(--ground); stroke:var(--rule); stroke-width:1}
-  .sys-div{fill:none; stroke:var(--rule); stroke-width:1}
-  .src{fill:none; stroke:var(--ink-3); stroke-width:1}
-  .ref{fill:none; stroke:var(--ink); stroke-width:1.2; stroke-dasharray:5 4}
-  .ctx{fill:none; stroke:var(--accent); stroke-width:1.5}
-  .gate{fill:var(--panel); stroke:var(--accent); stroke-width:1.25}
+  /* the marks beside the Sparrow and Nest headings */
   .hex{fill:var(--ink)}
   .pill{fill:var(--panel); stroke:var(--accent); stroke-width:1.25; stroke-dasharray:1.5 3.5; stroke-linecap:round}
   .who{fill:var(--ink)}
-  .mk-ink{fill:var(--ink)} .mk-grey{fill:var(--ink-3)} .mk-acc{fill:var(--accent)}
-  .arch-tall .ref{stroke-width:1.1; stroke-dasharray:4 3}
-
-  /* a request leaves one Sparrow, passes through both Nests, and context comes back */
-  .sig{fill:none; stroke-width:7; stroke-linecap:round; stroke-dasharray:.1 200; opacity:0}
-  .arch-tall .sig{stroke-width:5.5}
-  .sig-req{stroke:var(--ink)}
-  .sig-ctx{stroke:var(--accent)}
-  .plate.live .sig-req{animation:sig-req 10s linear infinite}
-  .plate.live .sig-ctx{animation:sig-ctx 10s linear infinite}
-  @keyframes sig-req{
-    0%{stroke-dashoffset:0; opacity:0}
-    3%{stroke-dashoffset:0; opacity:1; animation-timing-function:cubic-bezier(.45,0,.3,1)}
-    42%{stroke-dashoffset:-99.9; opacity:1}
-    45%,100%{stroke-dashoffset:-99.9; opacity:0}
-  }
-  @keyframes sig-ctx{
-    0%,48%{stroke-dashoffset:0; opacity:0}
-    51%{stroke-dashoffset:0; opacity:1; animation-timing-function:cubic-bezier(.45,0,.3,1)}
-    74%{stroke-dashoffset:-99.9; opacity:1}
-    77%,100%{stroke-dashoffset:-99.9; opacity:0}
-  }
-
-  .legend{display:flex; flex-wrap:wrap; gap:10px clamp(18px,2.6vw,36px); margin-top:clamp(22px,2.6vw,34px); padding-top:16px; border-top:1px solid var(--rule)}
-  .legend li{display:inline-flex; align-items:center; gap:10px; font-family:var(--mono); font-size:11.5px; color:var(--ink-2)}
-  .legend svg{width:30px; height:12px; flex:none; overflow:visible}
-  .plate figcaption{margin-top:18px; max-width:44em; color:var(--ink-2); font-size:17px; line-height:1.5; text-wrap:pretty}
 
   /* principles */
   .tenets{border-bottom:1px solid var(--rule); margin-top:clamp(4px,1vw,12px)}
@@ -313,17 +254,10 @@
   /* ---------- motion: opt-in from JS, so the page is complete without it ---------- */
   .motion [data-r]{opacity:0; transform:translateY(14px); transition:opacity .9s var(--ease), transform .9s var(--ease)}
   .motion [data-r].in{opacity:1; transform:none}
-  .arch > g{transition:opacity .8s var(--ease)}
-  .motion .plate:not(.in) .arch > g{opacity:0}
-  .plate .g-sys{transition-delay:.15s}
-  .plate .g-sparrow{transition-delay:.3s}
-  .plate .g-nest{transition-delay:.45s}
-  .plate .g-links{transition-delay:.65s}
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
     .nerve i{animation:none; display:none}
-    .plate.live .sig{animation:none}
-    .mail span, .arch > g{transition:none}
+    .mail span{transition:none}
   }
 </style>
 <noscript><style>.page-privacy{display:block}</style></noscript>
@@ -357,7 +291,6 @@
         <li>Organizational context</li>
         <li>Distributed knowledge</li>
       </ul>
-      <p class="venture">A Harvard Innovation Labs venture</p>
     </div>
   </section>
 
@@ -410,184 +343,6 @@
         </div>
       </div>
 
-      <figure class="plate" id="architecture" data-r>
-        <div class="plate-head">
-          <span class="label">System architecture</span>
-          <span class="label">Illustrative: two departments</span>
-        </div>
-
-        <!-- Wide drawing, 1040px and up. Columns are departments, rows are layers. -->
-        <svg class="arch arch-wide" viewBox="0 0 1160 524" role="img" aria-labelledby="aw-t aw-d">
-          <title id="aw-t">Ravenry system architecture</title>
-          <desc id="aw-d">Two departments, Engineering and Manufacturing. Each department has one Nest and two employees, and each employee has their own Sparrow. Every Sparrow exchanges references with its department's Nest, and the two Nests exchange references with each other. Each Sparrow reads sources in place from the existing systems below: documents, messages, meetings, email, databases, ERP and CRM. Context passes from the Test Engineer's Sparrow in Engineering to the Production Lead's Sparrow in Manufacturing through a permission check.</desc>
-          <defs>
-            <marker id="w-ink" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-ink" d="M0 .8L8 4L0 7.2z"/></marker>
-            <marker id="w-grey" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-grey" d="M0 .8L8 4L0 7.2z"/></marker>
-            <marker id="w-acc" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-acc" d="M0 .8L8 4L0 7.2z"/></marker>
-          </defs>
-
-          <g class="g-bound">
-            <text class="t-name" x="0" y="106">Nest</text>
-            <text class="t-note" x="0" y="126">Organizational</text>
-            <text class="t-note" x="0" y="141">intelligence</text>
-            <text class="t-name" x="0" y="296">Sparrow</text>
-            <text class="t-note" x="0" y="316">Individual</text>
-            <text class="t-note" x="0" y="331">intelligence</text>
-            <text class="t-name" x="0" y="474">Existing systems</text>
-            <text class="t-note" x="0" y="494">Information stays</text>
-            <text class="t-note" x="0" y="509">where it lives</text>
-            <rect class="bound" x="170.5" y="28.5" width="469" height="374"/>
-            <rect class="bound" x="690.5" y="28.5" width="469" height="374"/>
-            <text class="t-cap" x="190" y="54">ENGINEERING</text>
-            <text class="t-cap" x="710" y="54">MANUFACTURING</text>
-          </g>
-
-          <g class="g-sys">
-            <rect class="sys" x="170.5" y="452.5" width="989" height="56"/>
-            <path class="sys-div" d="M335.5 452.5v56M500.5 452.5v56M665.5 452.5v56M830.5 452.5v56M995.5 452.5v56"/>
-            <text class="t-sys" x="253" y="485">Documents</text>
-            <text class="t-sys" x="418" y="485">Messages</text>
-            <text class="t-sys" x="583" y="485">Meetings</text>
-            <text class="t-sys" x="748" y="485">Email</text>
-            <text class="t-sys" x="913" y="485">Databases</text>
-            <text class="t-sys" x="1078" y="485">ERP and CRM</text>
-            <path class="src" d="M240 452V338" marker-end="url(#w-grey)"/>
-            <path class="src" d="M470 452V338" marker-end="url(#w-grey)"/>
-            <path class="src" d="M860 452V338" marker-end="url(#w-grey)"/>
-            <path class="src" d="M1090 452V338" marker-end="url(#w-grey)"/>
-          </g>
-
-          <g class="g-links">
-            <path class="ref" d="M292.7 262.7L352.3 147.3" marker-start="url(#w-ink)" marker-end="url(#w-ink)"/>
-            <path class="ref" d="M517.3 262.7L457.7 147.3" marker-start="url(#w-ink)" marker-end="url(#w-ink)"/>
-            <path class="ref" d="M812.7 262.7L872.3 147.3" marker-start="url(#w-ink)" marker-end="url(#w-ink)"/>
-            <path class="ref" d="M1037.3 262.7L977.7 147.3" marker-start="url(#w-ink)" marker-end="url(#w-ink)"/>
-            <path class="ref" d="M506 110H824" marker-start="url(#w-ink)" marker-end="url(#w-ink)"/>
-            <path class="ctx" d="M570 332V360Q570 368 578 368H752Q760 368 760 360V339" marker-end="url(#w-acc)"/>
-            <path class="gate" d="M665 102.5l7.5 7.5-7.5 7.5-7.5-7.5z"/>
-            <path class="gate" d="M665 360.5l7.5 7.5-7.5 7.5-7.5-7.5z"/>
-          </g>
-
-          <g class="g-signal" aria-hidden="true">
-            <path class="sig sig-req" pathLength="100" d="M810 268L875 142L830 110H500L455 142L520 268"/>
-            <path class="sig sig-ctx" pathLength="100" d="M570 332V360Q570 368 578 368H752Q760 368 760 360V332"/>
-          </g>
-
-          <g class="g-nest">
-            <path class="hex" d="M310 110l26-32h138l26 32-26 32H336z"/>
-            <text class="t-hex" x="405" y="108">Nest</text>
-            <text class="t-hexsub" x="405" y="126">Engineering</text>
-            <path class="hex" d="M830 110l26-32h138l26 32-26 32H856z"/>
-            <text class="t-hex" x="925" y="108">Nest</text>
-            <text class="t-hexsub" x="925" y="126">Manufacturing</text>
-          </g>
-
-          <g class="g-sparrow">
-            <rect class="pill" x="190" y="268" width="200" height="64" rx="32"/>
-            <circle class="who" cx="218" cy="300" r="6.5"/>
-            <text class="t-node" x="236" y="297">Sparrow</text>
-            <text class="t-role" x="236" y="314">Materials Engineer</text>
-
-            <rect class="pill" x="420" y="268" width="200" height="64" rx="32"/>
-            <circle class="who" cx="448" cy="300" r="6.5"/>
-            <text class="t-node" x="466" y="297">Sparrow</text>
-            <text class="t-role" x="466" y="314">Test Engineer</text>
-
-            <rect class="pill" x="710" y="268" width="200" height="64" rx="32"/>
-            <circle class="who" cx="738" cy="300" r="6.5"/>
-            <text class="t-node" x="756" y="297">Sparrow</text>
-            <text class="t-role" x="756" y="314">Production Lead</text>
-
-            <rect class="pill" x="940" y="268" width="200" height="64" rx="32"/>
-            <circle class="who" cx="968" cy="300" r="6.5"/>
-            <text class="t-node" x="986" y="297">Sparrow</text>
-            <text class="t-role" x="986" y="314">Process Engineer</text>
-          </g>
-        </svg>
-
-        <!-- Tall drawing, below 1040px. Same topology, without the role names. -->
-        <svg class="arch arch-tall" viewBox="0 0 360 380" role="img" aria-labelledby="at-t at-d">
-          <title id="at-t">Ravenry system architecture</title>
-          <desc id="at-d">Two departments, Engineering and Manufacturing. Each department has one Nest and two employees, and each employee has their own Sparrow. Every Sparrow exchanges references with its department's Nest, and the two Nests exchange references with each other. Each Sparrow reads sources in place from the existing systems below: documents, messages, meetings, email, databases, ERP and CRM. Context passes from one Sparrow in Engineering to one in Manufacturing through a permission check.</desc>
-          <defs>
-            <marker id="t-ink" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-ink" d="M0 .8L8 4L0 7.2z"/></marker>
-            <marker id="t-grey" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-grey" d="M0 .8L8 4L0 7.2z"/></marker>
-            <marker id="t-acc" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="mk-acc" d="M0 .8L8 4L0 7.2z"/></marker>
-          </defs>
-
-          <g class="g-bound">
-            <rect class="bound" x="1" y="1" width="173" height="243"/>
-            <rect class="bound" x="186" y="1" width="173" height="243"/>
-            <text class="t-cap" x="12" y="22">ENGINEERING</text>
-            <text class="t-cap" x="197" y="22">MANUFACTURING</text>
-          </g>
-
-          <g class="g-sys">
-            <rect class="sys" x="1" y="296" width="358" height="56"/>
-            <path class="sys-div" d="M120.5 296v56M239.5 296v56M1 324h358"/>
-            <text class="t-sys" x="60.5" y="313.5">Documents</text>
-            <text class="t-sys" x="180" y="313.5">Messages</text>
-            <text class="t-sys" x="299.5" y="313.5">Meetings</text>
-            <text class="t-sys" x="60.5" y="341.5">Email</text>
-            <text class="t-sys" x="180" y="341.5">Databases</text>
-            <text class="t-sys" x="299.5" y="341.5">ERP and CRM</text>
-            <path class="src" d="M32.5 296V199" marker-end="url(#t-grey)"/>
-            <path class="src" d="M114.5 296V199" marker-end="url(#t-grey)"/>
-            <path class="src" d="M245.5 296V199" marker-end="url(#t-grey)"/>
-            <path class="src" d="M327.5 296V199" marker-end="url(#t-grey)"/>
-            <text class="t-cap" x="1" y="372">EXISTING SYSTEMS · INFORMATION STAYS IN PLACE</text>
-          </g>
-
-          <g class="g-links">
-            <path class="ref" d="M47.7 151.2L61.3 98.8" marker-start="url(#t-ink)" marker-end="url(#t-ink)"/>
-            <path class="ref" d="M127.3 151.2L113.7 98.8" marker-start="url(#t-ink)" marker-end="url(#t-ink)"/>
-            <path class="ref" d="M232.7 151.2L246.3 98.8" marker-start="url(#t-ink)" marker-end="url(#t-ink)"/>
-            <path class="ref" d="M312.3 151.2L298.7 98.8" marker-start="url(#t-ink)" marker-end="url(#t-ink)"/>
-            <path class="ref" d="M154 70H206" marker-start="url(#t-ink)" marker-end="url(#t-ink)"/>
-            <path class="ctx" d="M142.5 194V212Q142.5 218 148.5 218H211.5Q217.5 218 217.5 212V200" marker-end="url(#t-acc)"/>
-            <path class="gate" d="M180 64.5l5.5 5.5-5.5 5.5-5.5-5.5z"/>
-            <path class="gate" d="M180 212.5l5.5 5.5-5.5 5.5-5.5-5.5z"/>
-          </g>
-
-          <g class="g-signal" aria-hidden="true">
-            <path class="sig sig-req" pathLength="100" d="M231.5 156L247.5 94L210.5 70H149.5L112.5 94L128.5 156"/>
-            <path class="sig sig-ctx" pathLength="100" d="M142.5 194V212Q142.5 218 148.5 218H211.5Q217.5 218 217.5 212V194"/>
-          </g>
-
-          <g class="g-nest">
-            <path class="hex" d="M25.5 70l18-24h88l18 24-18 24h-88z"/>
-            <text class="t-hex" x="87.5" y="68">Nest</text>
-            <text class="t-hexsub" x="87.5" y="81">Engineering</text>
-            <path class="hex" d="M210.5 70l18-24h88l18 24-18 24h-88z"/>
-            <text class="t-hex" x="272.5" y="68">Nest</text>
-            <text class="t-hexsub" x="272.5" y="81">Manufacturing</text>
-          </g>
-
-          <g class="g-sparrow">
-            <rect class="pill" x="7.5" y="156" width="78" height="38" rx="19"/>
-            <circle class="who" cx="22.5" cy="175" r="4.5"/>
-            <text class="t-node" x="32" y="179.2">Sparrow</text>
-            <rect class="pill" x="89.5" y="156" width="78" height="38" rx="19"/>
-            <circle class="who" cx="104.5" cy="175" r="4.5"/>
-            <text class="t-node" x="114" y="179.2">Sparrow</text>
-            <rect class="pill" x="192.5" y="156" width="78" height="38" rx="19"/>
-            <circle class="who" cx="207.5" cy="175" r="4.5"/>
-            <text class="t-node" x="217" y="179.2">Sparrow</text>
-            <rect class="pill" x="274.5" y="156" width="78" height="38" rx="19"/>
-            <circle class="who" cx="289.5" cy="175" r="4.5"/>
-            <text class="t-node" x="299" y="179.2">Sparrow</text>
-          </g>
-        </svg>
-
-        <ul class="legend" aria-label="Legend">
-          <li><svg viewBox="0 0 30 12" aria-hidden="true"><path class="ref" d="M0 6h30"/></svg>References</li>
-          <li><svg viewBox="0 0 30 12" aria-hidden="true"><path class="ctx" d="M0 6h30"/></svg>Context, released with permission</li>
-          <li><svg viewBox="0 0 30 12" aria-hidden="true"><path class="src" d="M0 6h30"/></svg>Sources, read in place</li>
-          <li><svg viewBox="0 0 30 12" aria-hidden="true"><path class="gate" d="M15 .5l5.5 5.5-5.5 5.5L9.500 6z"/></svg>Permission check</li>
-          <li><svg viewBox="0 0 30 12" aria-hidden="true"><rect class="pill" x=".7" y=".7" width="28.6" height="10.6" rx="5.3"/></svg>Private to one person</li>
-        </ul>
-        <figcaption>A question raised in Manufacturing is answered from Engineering. References locate the source; its content is released only with permission. This is the architecture as designed: Sparrow runs today as a <a class="link" href="https://sparrow.ravenry.us">hosted prototype</a>, and Nest is in development.</figcaption>
-      </figure>
     </div>
   </section>
 
@@ -626,7 +381,7 @@
       <div class="body">
         <h2 class="statement" data-r>The right context, for the right person, at the moment it matters.</h2>
         <div class="prose" data-r>
-          <p>Ravenry is a Harvard Innovation Labs venture founded by Hugh Salva and Justin Adorante. Its aim is an organization that can act on everything it knows without first gathering it all into one place.</p>
+          <p>Ravenry was founded by Hugh Salva and Justin Adorante. Its aim is an organization that can act on everything it knows without first gathering it all into one place.</p>
           <p>The company pairs its software with hands-on implementation. Each engagement begins with a single workflow, mapped and deployed by the team that builds the system.</p>
         </div>
         <dl class="team" data-r>
@@ -645,7 +400,7 @@
       <div class="body">
         <h2 class="statement">Start a conversation.</h2>
         <div class="prose">
-          <p>For pilots, partnerships, and questions about the architecture, write to the founding team.</p>
+          <p>For pilots and partnerships, write to the founding team.</p>
         </div>
         <a class="mail" href="mailto:contact@ravenry.us">contact@ravenry.us <span aria-hidden="true">→</span></a>
       </div>
@@ -728,7 +483,7 @@
       <a id="linkedin" href="#" rel="noopener" hidden>LinkedIn</a>
       <a href="#/privacy">Privacy</a>
     </nav>
-    <p class="legal">© 2026 Ravenry LLC · A Harvard Innovation Labs venture</p>
+    <p class="legal">© 2026 Ravenry LLC</p>
   </div>
 </footer>
 
@@ -794,18 +549,14 @@
       }, {threshold:0.2}).observe(film);
     }
 
-    // Blocks rise into place as they arrive, and the diagram's signal runs only while it is on screen.
+    // Blocks rise into place as they arrive.
     if (!("IntersectionObserver" in window)) return;
-    var plate = document.getElementById("architecture");
     if (!reduce){
       root.classList.add("motion");
       var seen = new IntersectionObserver(function(entries){
         entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); seen.unobserve(e.target); } });
       }, {rootMargin:"0px 0px -10% 0px", threshold:0.08});
       document.querySelectorAll("[data-r]").forEach(function(el){ seen.observe(el); });
-      new IntersectionObserver(function(entries){
-        entries.forEach(function(e){ plate.classList.toggle("live", e.isIntersecting); });
-      }, {threshold:0.3}).observe(plate);
     }
   })();
 </script>

@@ -4,7 +4,6 @@ Company site for Ravenry, served at ravenry.us. One static file, no build step.
 
 - `index.html` is the whole site: a single scrolling page (hero, problem, system, principles, company, contact) plus the privacy policy.
 - Section links are plain anchors: `#product`, `#principles`, `#company`, `#contact`. The privacy policy is at `#/privacy`. The old routes `#/how`, `#/device`, and `#/partners` still resolve to the matching section.
-- The architecture diagram is inline SVG, drawn twice: a wide version for screens 1040px and up, and a portrait version below that. Change both when the diagram changes.
 - Fonts (Archivo, Newsreader, JetBrains Mono) load from Google Fonts. Everything else is inline.
 - Contact is a `mailto:` link to contact@ravenry.us. The site collects nothing.
 - The footer LinkedIn link stays hidden until `LINKEDIN_URL` is set near the top of the script.
